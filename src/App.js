@@ -11,14 +11,14 @@ function App() {
     <BrowserRouter>
       <div style={containerStyle}>
         
-        {/* 2. Navigation Menu (Simple Pink Design) */}
+        {}
         <nav style={navStyle}>
           <Link style={linkStyle} to="/">Home</Link>
           <Link style={linkStyle} to="/about">About</Link>
           <Link style={linkStyle} to="/contact">Contact</Link>
         </nav>
 
-        {/* 3. Routing Logic */}
+        {}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -30,7 +30,7 @@ function App() {
   );
 }
 
-// 4. Simple Pink Styles
+
 const containerStyle = {
   backgroundColor: '#fff0f3',
   minHeight: '100vh',
